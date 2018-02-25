@@ -1,3 +1,5 @@
+The following information is intended to guide hunt efforts leveraging collected process information, backed by an analysis tool.
+
 ### Malicious use of administration tools
 
 * Full command lines, filtered by system paths & program files
