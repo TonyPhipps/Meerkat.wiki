@@ -1,20 +1,24 @@
 ### [Path Interception](https://attack.mitre.org/wiki/Technique/T1034)
+_Tactic: Persistence, Privilege Escalation_
 
 * Select Path and ProcessName; aggregate by ProcessName
 
 > Monitor file creation for files named after partial directories and in locations that may be searched for common processes through the environment variable, or otherwise should not be user writable. Monitor the executing process for process executable paths that are named for partial directories. Monitor file creation for programs that are named after Windows system programs or programs commonly executed without a path (such as "findstr," "net," and "python"). If this activity occurs outside of known administration activity, upgrades, installations, or patches, then it may be suspicious.
 
 ### [Scheduled Tasks](https://attack.mitre.org/wiki/Technique/T1053)
+_Tactic: Execution, Persistence, Privilege Escalation_
 
 * Select Path and ProcessName where Services is NOT Null; Aggregate by Path and ProcessName
 
 > Monitor process execution from the svchost.exe in Windows 10 and the Windows Task Scheduler taskeng.exe for older versions of Windows.
 
 ### [Access Token Manipulation](https://attack.mitre.org/wiki/Technique/T1134)
+_Tactic: Defense Evasion, Privilege Escalation_
 
 > Look for inconsistencies such as user owns processes impersonating the local SYSTEM account.
 
 ### [Application Shimming](https://attack.mitre.org/wiki/Technique/T1138)
+_Tactic: Persistence, Privilege Escalation_
 
 > Monitor process execution for sdbinst.exe and command-line arguments for potential indications of application shim abuse.
 
