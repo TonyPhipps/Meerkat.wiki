@@ -1,5 +1,3 @@
-The following information is intended to guide hunt efforts leveraging collected process information, backed by an analysis tool.
-
 ### Malicious use of administration tools
 
 * Full command lines, filtered by system paths & program files
@@ -17,7 +15,7 @@ The following information is intended to guide hunt efforts leveraging collected
 
 * Path strings and userid, whitelisting c:\windows and c:\program files
 
-### Path Interception
+### [Path Interception](https://attack.mitre.org/wiki/Technique/T1034)
 
 * Path strings and process names, aggregated by process name
 
