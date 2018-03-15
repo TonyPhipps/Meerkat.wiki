@@ -10,6 +10,14 @@
 
 > Monitor process execution from the svchost.exe in Windows 10 and the Windows Task Scheduler taskeng.exe for older versions of Windows.
 
+### [Access Token Manipulation](https://attack.mitre.org/wiki/Technique/T1134)
+
+> Look for inconsistencies such as user owns processes impersonating the local SYSTEM account.
+
+### [Application Shimming](https://attack.mitre.org/wiki/Technique/T1138)
+
+> Monitor process execution for sdbinst.exe and command-line arguments for potential indications of application shim abuse.
+
 ### Malicious use of administration tools
 
 * Full command lines, filtered by system paths & program files
