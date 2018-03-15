@@ -10,4 +10,4 @@ _Tactic: Persistence_
 
 * Select BIOSInstallDate, BIOSVersion, SMBIOSBIOSVersion, BIOSManufacturer
 
-Monitor for suspicious BIOS properties, which may indicate malicious modification.
+> Monitor for suspicious BIOS properties, which may indicate malicious modification.
