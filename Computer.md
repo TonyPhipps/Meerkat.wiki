@@ -1,4 +1,5 @@
 ### [Hypervisor](https://attack.mitre.org/wiki/Technique/T1062)
+_Tactic: Persistence_
 
 * Select HypervisorPresent where HypervisorPresent equal True
 
