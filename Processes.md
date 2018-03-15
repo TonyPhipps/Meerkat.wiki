@@ -1,3 +1,15 @@
+### [Path Interception](https://attack.mitre.org/wiki/Technique/T1034)
+
+* Select Path and ProcessName; aggregate by ProcessName
+
+> Monitor file creation for files named after partial directories and in locations that may be searched for common processes through the environment variable, or otherwise should not be user writable. Monitor the executing process for process executable paths that are named for partial directories. Monitor file creation for programs that are named after Windows system programs or programs commonly executed without a path (such as "findstr," "net," and "python"). If this activity occurs outside of known administration activity, upgrades, installations, or patches, then it may be suspicious.
+
+### Scheduled Tasks
+
+* Select Path and ProcessName where Services is NOT Null; Aggregate by Path and ProcessName
+
+> Monitor process execution from the svchost.exe in Windows 10 and the Windows Task Scheduler taskeng.exe for older versions of Windows.
+
 ### Malicious use of administration tools
 
 * Full command lines, filtered by system paths & program files
@@ -15,9 +27,7 @@
 
 * Path strings and userid, whitelisting c:\windows and c:\program files
 
-### [Path Interception](https://attack.mitre.org/wiki/Technique/T1034)
 
-* Path strings and process names, aggregated by process name
 
 ### Protection mechanisms not running
 
