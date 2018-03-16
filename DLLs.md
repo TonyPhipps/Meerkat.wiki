@@ -18,3 +18,10 @@ _Tactic: Persistence, Privilege Escalation_
 * Select Process where DLLName contains user32
 
 > Monitor DLL loads by processes that load user32.dll and look for DLLs that are not recognized or not normally loaded into a process.
+
+### [DLL Search Order Hijacking](https://attack.mitre.org/wiki/Technique/T1038)
+_Tactic: Defense Evasion, Persistence, Privilege Escalation_
+
+* Select all, aggregate by all
+
+> Changes in the set of DLLs that are loaded by a process (compared with past behavior) that do not correlate with known software, patches, etc., are suspicious.
