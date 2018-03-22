@@ -14,7 +14,7 @@ These thumbprints are expired, but are "OK" to have on a typical Windows system.
 
 
 ### [Install Root Certificate](https://attack.mitre.org/wiki/Technique/T1130)
-_Tactic: Execution, Persistence_
+_Tactic: Defense Evasion_
 
 * Select Thumbprint, Issuer, Subject where Path equals "LocalMachine\Root"
 
