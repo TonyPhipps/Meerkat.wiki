@@ -10,7 +10,7 @@ WHERE HypervisorPresent = True
 
 * [Mitre Hypervisor](https://attack.mitre.org/wiki/Technique/T1062)
 
-### Firmware Modifications
+### Unauthorized Firmware Modifications
 _Persistence_
 
 Monitor for suspicious BIOS properties, which may indicate malicious modification.
