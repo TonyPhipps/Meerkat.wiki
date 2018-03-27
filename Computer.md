@@ -4,7 +4,7 @@ _Persistence_
 Monitor for hypervisor being present. Note that some rootkits may operate a hypervisor in such a way that hides it from the operating system, so this tool alone should be considered inconclusive if no hypervisor is reported.
 
 ```
-SELECT UNIQUE HypervisorPresent 
+SELECT * 
 WHERE HypervisorPresent = True
 ```
 
