@@ -3,7 +3,10 @@ _Persistence_
 
 Monitor for hypervisor being present. Note that some rootkits may operate a hypervisor in such a way that hides it from the operating system, so this tool alone should be considered inconclusive if no hypervisor is reported.
 
-`SELECT UNIQUE HypervisorPresent WHERE HypervisorPresent = True`
+```
+SELECT UNIQUE HypervisorPresent 
+WHERE HypervisorPresent = True
+```
 
 * [Mitre Hypervisor](https://attack.mitre.org/wiki/Technique/T1062)
 
