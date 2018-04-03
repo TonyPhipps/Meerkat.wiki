@@ -1,3 +1,5 @@
+Check out [Notable Event Log Entries](https://github.com/TonyPhipps/THRecon/wiki/Notable-Event-Log-Entries)
+
 ### [Account Manipulation](https://attack.mitre.org/wiki/Technique/T1098)
 _Tactic: Credential Access_
 
