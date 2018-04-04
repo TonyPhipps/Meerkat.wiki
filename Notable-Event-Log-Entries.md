@@ -10,11 +10,13 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4625 | Failed Login |
 | 4648 | Logon was Attempted with Explicit Credentials |
 | 4649 | A replay attack was detected. |
+| 4657 | A registry value was modified |
 | 4672 | Special privileges assigned to new logon |
 | 4673 | A privileged service was called |
 | 4688 | A new process has been created |
 | 4697 | A service was installed in the system |
 | 4698 | scheduled task creation |
+| 4702 | A scheduled task was updated |
 | 4714 | Encrypted data recovery policy was changed. |
 | 4715 | The audit policy (SACL) on an object was changed. |
 | 4719 | System audit policy was changed. |
@@ -67,3 +69,9 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | EventID | Description |
 | :---: | :--- |
 | 106 | Task Scheduled |
+
+### Microsoft-Windows-Powershell/Operational
+
+| EventID | Description |
+| :---: | :--- |
+| 4104 | Scriptblock executed |
