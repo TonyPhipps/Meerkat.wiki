@@ -69,6 +69,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | EventID | Description |
 | :---: | :--- |
 | 106 | Task Scheduled |
+| 200 | Task Executed |
 
 ### Microsoft-Windows-Powershell/Operational
 
