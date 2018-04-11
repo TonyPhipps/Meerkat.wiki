@@ -45,11 +45,11 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | EventID | Description |
 | :---: | :--- |
 | 104 | Event Log was Cleared |
-| 7030 | System, Service Creation Errors |
-| 7034 | System, service terminated unexpectedly |
+| 7030 | Service Creation Errors |
+| 7034 | service terminated unexpectedly |
 | 7036 | The [Service Name] service entered the [Status] state |
 | 7040 | The service state has changed |
-| 7045 | System, A service was installed in the system |
+| 7045 | A service was installed in the system |
 
 ### Microsoft-Windows-PrintService/Operational Events
 
