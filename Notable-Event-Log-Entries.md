@@ -76,4 +76,5 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 
 | EventID | Description |
 | :---: | :--- |
+| 4103 | Pipeline executed |
 | 4104 | Scriptblock executed |
