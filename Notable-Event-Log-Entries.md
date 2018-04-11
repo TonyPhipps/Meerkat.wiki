@@ -78,3 +78,5 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | :---: | :--- |
 | 4103 | Pipeline executed |
 | 4104 | Scriptblock executed |
+| 40962 | PowerShell Console Startup |
+| 24577 | Powershell script ran |
