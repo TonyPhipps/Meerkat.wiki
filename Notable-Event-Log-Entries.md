@@ -8,6 +8,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4618 | A monitored security event pattern has occurred. |
 | 4624 | An account was successfully logged on |
 | 4625 | Failed Login |
+| 4634 | Logoff |
 | 4648 | Logon was Attempted with Explicit Credentials |
 | 4649 | A replay attack was detected. |
 | 4657 | A registry value was modified |
@@ -31,6 +32,8 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4740 | Account locked out |
 | 4754 | A security-enabled universal group was created. |
 | 4755 | A security-enabled universal group was changed. |
+| 4764 | Group type changed |
+| 4767 | Account Unlocked |
 | 4776 | Successful /Failed Account Authentication |
 | 4907 | Auditing settings on object were changed. |
 | 4908 | Special Groups Logon table modified. |
