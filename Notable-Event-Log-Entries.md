@@ -4,7 +4,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 
 | EventID | Description |
 | :---: | :--- |
-1100 | Event Log Service shutdown |
+| 1100 | Event Log Service shutdown |
 | 1102 | Audit log cleared |
 | 4618 | Monitored security event pattern occurred |
 | 4621 | Administrator recovered system from CrashOnAuditFail. Users who are not administrators will now be allowed to log on. Some auditable activity might not have been recorded. |
