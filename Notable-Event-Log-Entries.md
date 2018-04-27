@@ -122,6 +122,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | EventID | Description |
 | :---: | :--- |
 | 104 | Event Log was Cleared |
+| 7022 | Service hung on starting |
 | 7030 | Service Creation Errors |
 | 7034 | service terminated unexpectedly |
 | 7036 | The [Service Name] service entered the [Status] state |
