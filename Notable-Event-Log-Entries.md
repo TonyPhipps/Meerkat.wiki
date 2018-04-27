@@ -43,6 +43,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4740 | Account locked out |
 | 4754 | Security-enabled universal group created |
 | 4755 | Security-enabled universal group changed |
+| 4756 | Member was added to a security-enabled universal group |
 | 4764 | Group type changed |
 | 4765 | SID History was added to an account |
 | 4766 | Attempt to add SID History to an account failed |
