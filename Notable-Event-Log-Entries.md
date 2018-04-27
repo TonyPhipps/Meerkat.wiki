@@ -15,7 +15,6 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4649 | Replay attack detected |
 | 4657 | Registry value modified |
 | 4672 | Special privileges assigned to new logon |
-| 4673 | Privileged service called |
 | 4688 | New process created |
 | 4689 | Process terminated |
 | 4692 | Backup of data protection master key attempted |
