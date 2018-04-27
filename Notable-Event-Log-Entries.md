@@ -35,6 +35,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4724 | Attempt to reset an account password |
 | 4727 | Security-enabled global group was created |
 | 4728 | Member was added to a security-enabled global group |
+| 4731 | Security-enabled local group created |
 | 4732 | Member was added to a security-enabled local group |
 | 4735 | Security-enabled local group was changed |
 | 4737 | Security-enabled global group changed |
