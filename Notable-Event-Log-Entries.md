@@ -125,6 +125,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 7022 | Service hung on starting |
 | 7023 | Service terminated with error |
 | 7024 | Service terminated with the following service-specific error |
+| 7026 | The boot-start or system-start driver(s) [did not/failed to] load |
 | 7030 | Service Creation Errors |
 | 7034 | service terminated unexpectedly |
 | 7036 | The [Service Name] service entered the [Status] state |
