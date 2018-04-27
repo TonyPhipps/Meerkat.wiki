@@ -98,6 +98,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 5377 | Credential Manager credentials were restored from a backup |
 | 5447 | Windows Filtering Platform filter changed |
 | 5453 | IPsec negotiation with a remote computer failed because the IKE and AuthIP IPsec Keying Modules (IKEEXT) service is not started |
+| 5158 | The Windows Filtering Platform has permitted a bind to a local port. |
 | 5480 | IPsec Services failed to get the complete list of network interfaces on the computer This poses a potential security risk because some of the network interfaces may not get the protection provided by the applied IPsec filters Use the IP Security Monitor snap-in to diagnose the problem |
 | 5483 | IPsec Services failed to initialize RPC server IPsec Services could not be started |
 | 5484 | IPsec Services has experienced a critical failure and has been shut down shutdown of IPsec Services can put the computer at greater risk of network attack or expose the computer to potential security risks |
