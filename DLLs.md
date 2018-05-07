@@ -1,27 +1,46 @@
-### [LSASS Driver](https://attack.mitre.org/wiki/Technique/T1177)
-_Tactic: Execution, Persistence_
+### LSASS Driver
+_Execution, Persistence_
 
-* Select DLLName where Process contains lsass
+Monitor DLL load operations in lsass.exe
 
-> Monitor DLL load operations in lsass.exe
+```
+SELECT DLLName 
+WHERE Process CONTAINS lsass
+```
 
-### [AppCert DLLs](https://attack.mitre.org/wiki/Technique/T1182)
-_Tactic: Persistence, Privilege Escalation_
+* [Mitre - LSASS Driver](https://attack.mitre.org/wiki/Technique/T1177)
 
-* Select DLLName, Process aggregated by DLLName
+### AppCert DLLs
+_Persistence, Privilege Escalation_
 
-> Monitor DLL loads by processes, specifically looking for DLLs that are not recognized or not normally loaded into a process.
+Monitor DLL loads by processes, specifically looking for DLLs that are not recognized or not normally loaded into a process.
 
-### [AppInit DLLs](https://attack.mitre.org/wiki/Technique/T1103)
-_Tactic: Persistence, Privilege Escalation_
+```
+SELECT DLLName, Process 
+GROUP BY DLLName
+```
 
-* Select Process where DLLName contains user32
+* [Mitre - AppCert DLLs](https://attack.mitre.org/wiki/Technique/T1182)
 
-> Monitor DLL loads by processes that load user32.dll and look for DLLs that are not recognized or not normally loaded into a process.
+### AppInit DLLs
+_Persistence, Privilege Escalation_
 
-### [DLL Search Order Hijacking](https://attack.mitre.org/wiki/Technique/T1038)
-_Tactic: Defense Evasion, Persistence, Privilege Escalation_
+Monitor DLL loads by processes that load user32.dll and look for DLLs that are not recognized or not normally loaded into a process.
 
-* Select all, aggregate by all
+```
+SELECT Process 
+WHERE DLLName CONTAINS user32
+```
 
-> Changes in the set of DLLs that are loaded by a process (compared with past behavior) that do not correlate with known software, patches, etc., are suspicious.
+* [Mitre - AppInit DLLs](https://attack.mitre.org/wiki/Technique/T1103)
+
+### DLL Search Order Hijacking
+_Defense Evasion, Persistence, Privilege Escalation_
+
+Changes in the set of DLLs that are loaded by a process (compared with past behavior) that do not correlate with known software, patches, etc., are suspicious.
+
+```
+SELECT *
+```
+
+* [Mitre - DLL Search Order Hijacking](https://attack.mitre.org/wiki/Technique/T1038)
