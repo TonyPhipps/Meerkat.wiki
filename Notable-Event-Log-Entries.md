@@ -56,6 +56,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4866 | Trusted forest information entry removed |
 | 4867 | Trusted forest information entry modified |
 | 4868 | Certificate manager denied a pending certificate request |
+| 4950 | A Windows Firewall setting has changed (local only) |
 | 4976 | During Main Mode negotiation, IPsec received an invalid negotiation packet If this problem persists, it could indicate a network issue or an attempt to modify or replay this negotiation |
 | 4977 | During Quick Mode negotiation, IPsec received an invalid negotiation packet If this problem persists, it could indicate a network issue or an attempt to modify or replay this negotiation |
 | 4978 | During Extended Mode negotiation, IPsec received an invalid negotiation packet If this problem persists, it could indicate a network issue or an attempt to modify or replay this negotiation |
