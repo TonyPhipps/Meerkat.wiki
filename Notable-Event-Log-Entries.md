@@ -169,6 +169,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 
 | EventID | Description                          | 
 |---------|--------------------------------------| 
+| 2002    | Windows Defender Firewall setting changed |
 | 2004    | Firewall Rule Added                  | 
 | 2005    | Firewall Rule Changed                | 
 | 2006    | Firewall Rule Deleted                | 
