@@ -174,11 +174,36 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 2033    | Firewall Rule Deleted                | 
 | 2009    | Firewall Failed to load group policy | 
 
+### Microsoft-Windows-Sysmon/Operational
 
+| EventID | Description                                           | 
+|---------|-------------------------------------------------------| 
+| 1       | Process creation                                      | 
+| 2       | A process changed a file creation time                | 
+| 3       | Network connection                                    | 
+| 4       | Sysmon service state changed                          | 
+| 5       | Process terminated                                    | 
+| 6       | Driver loaded                                         | 
+| 7       | Image loaded                                          | 
+| 8       | CreateRemoteThread                                    | 
+| 9       | RawAccessRead                                         | 
+| 10      | ProcessAccess                                         | 
+| 11      | FileCreate                                            | 
+| 12      | RegistryEvent (Object create and delete)              | 
+| 13      | RegistryEvent (Value Set)                             | 
+| 14      | RegistryEvent (Key and Value Rename)                  | 
+| 15      | FileCreateStreamHash                                  | 
+| 17      | PipeEvent (Pipe Created)                              | 
+| 18      | PipeEvent (Pipe Connected)                            | 
+| 19      | WmiEvent (WmiEventFilter activity detected)           | 
+| 20      | WmiEvent (WmiEventConsumer activity detected)         | 
+| 21      | WmiEvent (WmiEventConsumerToFilter activity detected) | 
+| 255     | Error                                                 | 
 
 
 Sources
 * [Detecting Lateral Movement through Tracking Event Logs - JPCERT Coordination Center](https://www.jpcert.or.jp/english/pub/sr/20170612ac-ir_research_en.pdf)
 * [Appendix L: Events to Monitor](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)
 * [Spotting the Adversary with Windows Event Log Monitoring](https://msdnshared.blob.core.windows.net/media/2017/10/Spotting_the_Adversary_with_Windows_Event_Log_Monitoring.pdf)
-* [MicrosoftDocs/windowsserverdocs](https://github.com/MicrosoftDocs/windowsserverdocs/blob/master/WindowsServerDocs/identity/ad-ds/plan/Appendix-L--Events-to-Monitor.md)
+* [Microsoft Docs - Events to Monitor](https://github.com/MicrosoftDocs/windowsserverdocs/blob/master/WindowsServerDocs/identity/ad-ds/plan/Appendix-L--Events-to-Monitor.md)
+* [Microsoft Docs - Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
