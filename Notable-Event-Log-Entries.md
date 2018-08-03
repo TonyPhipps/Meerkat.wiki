@@ -164,6 +164,17 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 40962 | PowerShell Console Startup |
 | 24577 | Powershell script ran |
 
+### Microsoft-Windows-Windows Firewall With Advanced Security/Firewall
+
+| EventID | Description                          | 
+|---------|--------------------------------------| 
+| 2004    | Firewall Rule Added                  | 
+| 2005    | Firewall Rule Changed                | 
+| 2006    | Firewall Rule Deleted                | 
+| 2033    | Firewall Rule Deleted                | 
+| 2009    | Firewall Failed to load group policy | 
+
+
 
 
 Sources
