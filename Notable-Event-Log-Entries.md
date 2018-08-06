@@ -123,6 +123,7 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | EventID | Description |
 | :---: | :--- |
 | 104 | Event Log was Cleared |
+| 1001 | System Crash |
 | 7022 | Service hung on starting |
 | 7023 | Service terminated with error |
 | 7024 | Service terminated with the following service-specific error |
@@ -134,6 +135,14 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 7036 | The [Service Name] service entered the [Status] state |
 | 7040 | The service state has changed |
 | 7045 | A service was installed in the system |
+
+### Application
+
+| EventID | Description |
+| :---: | :--- |
+| 1001 | Application Crash |
+| 1002 | Application Hang |
+| 1003 | Application Error |
 
 ### Microsoft-Windows-PrintService/Operational Events
 
