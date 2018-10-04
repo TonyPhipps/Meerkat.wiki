@@ -3,15 +3,11 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 ### Security Events
 
 | EventID | Description    | 
-|:-------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| 
+|:-------:|-------------------------------------------------------------------------------------------------------------------------------------------------------| 
 | 1100    | Event Log Service shutdown                                         | 
 | 1102    | Audit log cleared                                                  | 
 | 24586   | Error encountered converting volume                                | 
-| 24592   | Attempt to automatically restart conversion on volume %2 failed    | 
-| 24593   | Metadata write: Volume %2 returning errors while trying to modify metadata If failures continue, decrypt volume                                    | 
-| 24594   | Metadata rebuild: attempt to write a copy of metadata on volume %2 failed and may appear as disk corruption If failures continue, decrypt volume   | 
 | 4618    | Monitored security event pattern occurred                          | 
-| 4621    | Administrator recovered system from CrashOnAuditFail. Users who are not administrators will now be allowed to log on. Some auditable activity might not have been recorded. | 
 | 4624    | Account successfully logged on                                     | 
 | 4625    | Failed Login                                                       | 
 | 4634    | Logoff                                                             | 
