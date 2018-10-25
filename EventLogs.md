@@ -1,4 +1,4 @@
-Check out [Notable Event Log Entries](https://github.com/TonyPhipps/THRecon/wiki/Notable-Event-IDs)
+Check out [Notable Event Log Entries](https://github.com/TonyPhipps/SIEM/wiki/Notable-Event-IDs)
 
 ### Account Manipulation
 _Credential Access_
