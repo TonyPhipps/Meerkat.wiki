@@ -1,20 +1,32 @@
-### [Bypass User Account Control](https://attack.mitre.org/wiki/Technique/T1088)
-_Tactic: Defense Evasion, Privilege Escalation_
+### Bypass User Account Control
+_Defense Evasion, Privilege Escalation_
 
-* Select UserDomain, UserName, GroupName
+Monitor users in the local administrator group on system.
 
-> Monitor users in the local administrator group on system.
+```
+SELECT UserDomain, UserName, GroupName
+```
 
-### [Valid Accounts](https://attack.mitre.org/wiki/Technique/T1078)
-_Tactic: Defense Evasion, Persistence, Privilege Escalation_
+* [Mitre - Bypass User Account Control](https://attack.mitre.org/wiki/Technique/T1088)
 
-* Select UserDomain, UserName, GroupName
+### Valid Accounts
+_Defense Evasion, Persistence, Privilege Escalation_
 
-> Monitor for accounts that may have been created by an adversary for persistence.
+Monitor for accounts that may have been created by an adversary for persistence.
 
-### [Account Manipulation](https://attack.mitre.org/wiki/Technique/T1098)
-_Tactic: Credential Access_
+```
+SELECT UserDomain, UserName, GroupName
+```
 
-* Select UserDomain, UserName, GroupName
+* [Mitre - Valid Accounts](https://attack.mitre.org/wiki/Technique/T1078)
 
-> Monitor for modification of accounts in correlation with other suspicious activity.
+### Account Manipulation
+_Credential Access_
+
+Monitor for modification of accounts in correlation with other suspicious activity.
+
+```
+SELECT UserDomain, UserName, GroupName
+```
+
+* [Mitre - Account Manipulation](https://attack.mitre.org/wiki/Technique/T1098)

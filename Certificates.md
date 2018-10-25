@@ -9,12 +9,15 @@ D559A586669B08F46A30A133F8A9ED3D038E2EA8, Verisign
 109F1CAED645BB78B3EA2B94C0697C740733031C, Microsoft
 ```
 
+### Install Root Certificate
+_Defense Evasion_
 
-### [Install Root Certificate](https://attack.mitre.org/wiki/Technique/T1130)
-_Tactic: Defense Evasion_
+Monitor new certificates installed on a system that could be due to malicious activity. Check pre-installed certificates on new systems to ensure unnecessary or suspicious certificates are not present.
 
-* Select Thumbprint, Issuer, Subject where Path equals "LocalMachine\Root"
+```
+SELECT Thumbprint, Issuer, Subject
+WHERE Path = "LocalMachine\Root"
+```
 
-> Monitor new certificates installed on a system that could be due to malicious activity. Check pre-installed certificates on new systems to ensure unnecessary or suspicious certificates are not present.
-
-_[Sans](https://isc.sans.edu/forums/diary/Keep+An+Eye+on+your+Root+Certificates/23030/)_
+* [Mitre - Install Root Certificate](https://attack.mitre.org/wiki/Technique/T1130)
+* [Sans - Keep an Eye on your Root Certificates](https://isc.sans.edu/forums/diary/Keep+An+Eye+on+your+Root+Certificates/23030/)
