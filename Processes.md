@@ -86,3 +86,12 @@ WHERE UserName CONTAINS "Administrator" OR UserName STARTSWITH "NT AUTHORITY"
 
 * Filenames and Levenshtein score against system filenames
 * Filenames and path strings, blacklisting common system filenames
+
+
+## Processes
+
+- Processes with high resource consumption on CPU/Memory/Disk
+- Strings analysis
+- Processes with names similar to system processes or matching, but in a different directory.
+- Anomalous processes from users "SYSTEM" or the local administrators
+- Unusual DLL loading

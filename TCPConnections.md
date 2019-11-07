@@ -9,3 +9,10 @@ GROUP BY OwningProcessPath, LocalPort, RemotePort
 ```
 
 * [Mitre - Hooking](https://attack.mitre.org/wiki/Technique/T1179)
+
+
+## Connections
+
+- Active Connections
+- Listening Ports
+- Unusual process names that are listening or have open connections

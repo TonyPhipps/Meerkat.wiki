@@ -30,3 +30,9 @@ SELECT UserDomain, UserName, GroupName
 ```
 
 * [Mitre - Account Manipulation](https://attack.mitre.org/wiki/Technique/T1098)
+
+
+# Accounts
+
+- Unusual members of Administrators
+- Unusual members of Power Users, Backup Operators, Remote Desktop Users, etc.
