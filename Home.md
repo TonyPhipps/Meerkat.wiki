@@ -1,1 +1,1 @@
-Welcome to the THRecon wiki!
+Welcome to the Meerkat wiki!
