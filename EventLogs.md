@@ -1,4 +1,4 @@
-Check out [Notable Event Log Entries](https://github.com/TonyPhipps/SIEM/wiki/Notable-Event-IDs)
+Check out [Notable Event IDs](https://github.com/TonyPhipps/SIEM/blob/master/Notable-Event-IDs.md)
 
 ### Account Manipulation
 _Credential Access_
